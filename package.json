@@ -1,29 +1,18 @@
 {
   "name": "tech-debt-night-crew",
   "version": "1.0.0",
-  "description": "��#\u0000 \u0000t\u0000e\u0000c\u0000h\u0000-\u0000d\u0000e\u0000b\u0000t\u0000-\u0000n\u0000i\u0000g\u0000h\u0000t\u0000-\u0000c\u0000r\u0000e\u0000w\u0000-\u0000s\u0000h\u0000r\u0000n\u0000\r\u0000 \u0000",
-  "main": "index.js",
+  "description": "Tech Debt Night Crew: Autonomous agent team for automated tech debt reduction.",
+  "main": "src/index.js",
   "scripts": {
+    "start": "node src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/sharankandakur/tech-debt-night-crew-shrn.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/sharankandakur/tech-debt-night-crew-shrn/issues"
-  },
-  "homepage": "https://github.com/sharankandakur/tech-debt-night-crew-shrn#readme",
   "dependencies": {
     "@future-agi/omega-core": "^1.9.0",
     "@future-agi/omega-memory": "^1.9.0",
     "@future-agi/omega-sdk": "^1.9.0",
-    "axios": "^1.22.0",
+    "axios": "^1.7.9",
     "dotenv": "^18.0.10",
-    "eslint": "^10.17.0"
+    "eslint": "^9.17.0"
   }
 }
