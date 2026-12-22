@@ -1,0 +1,12 @@
+{
+  "queue": [
+    {
+      "id": "1",
+      "file": "src/index.js",
+      "rule": "no-unused-vars",
+      "message": "Unused variable detected",
+      "status": "failed"
+    }
+  ],
+  "completed": []
+}
