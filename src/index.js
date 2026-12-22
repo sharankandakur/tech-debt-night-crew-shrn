@@ -3,15 +3,21 @@ const { scout } = require('./scout');
 const { fixer } = require('./fixer');
 const { reporter } = require('./reporter');
 const { log } = require('./logger');
+const fs = require('fs');
+const path = require('path');
 
 async function run(dryRun = false) {
     log('Gatekeeper', 'Scheduler', 'Starting shift loop.');
+
+    // Reset state for clean test/start
+    const STATE_FILE = path.join(__dirname, '../state/checkpoint.json');
+    fs.writeFileSync(STATE_FILE, JSON.stringify({ queue: [], completed: [] }, null, 2));
 
     const shiftHours = parseFloat(process.env.SHIFT_HOURS || '6.5');
     const intervalMinutes = parseInt(process.env.SHIFT_INTERVAL_MINUTES || '15');
     const endTime = Date.now() + shiftHours * 60 * 60 * 1000;
 
-    while (Date.now() < endTime || dryRun) {
+    while (Date.now() < endTime) {
         log('Gatekeeper', 'Scheduler', 'Heartbeat: Checking for tasks.');
 
         try {

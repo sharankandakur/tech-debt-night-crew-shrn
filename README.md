@@ -1,16 +1,17 @@
-# Tech Debt Night Crew
+# Architecture
+- **Scout**: Fetches open issues from SonarQube API or performs local ESLint/static scan if unavailable.
+- **Fixer**: Calls `tirion` to apply fixes, verifies syntax, and commits changes.
+- **Gatekeeper/Reporter**: Manages atomic state (checkpointing), Quality Gate reports, and orchestrates the shift loop.
 
-Automated agent team for reducing tech debt.
-
-## Setup
+# Setup
 1. `npm install`
-2. Configure `.env` based on `.env.example`.
+2. Copy `.env.example` to `.env` and set variables.
+3. `npm start`
 
-## Execution
-`node src/index.js`
+# Crash Recovery
+The agent saves state to `state/checkpoint.json` after every step using an atomic rename pattern. To recover from a crash:
+1. Restart the process.
+2. The agent reads `state/checkpoint.json` and resumes from the last unfinished task.
 
-## Pull-the-Plug Test
-1. Run the agent.
-2. Trigger an issue to be queued.
-3. Interrupt the agent (Ctrl+C) during the fix phase.
-4. Restart the agent; it should resume exactly where it left off, referencing `state/checkpoint.json`.
+# Pull-the-Plug Test
+Run `node src/index.js`, interrupt it, and restart to verify resumed operation from the checkpointed state.

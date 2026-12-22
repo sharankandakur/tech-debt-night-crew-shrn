@@ -1,11 +1,53 @@
 {
   "queue": [
     {
-      "id": "1",
-      "file": "src/index.js",
-      "rule": "no-unused-vars",
-      "message": "Unused variable detected",
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-1-null",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
+      "rule": null,
+      "message": "Parsing error: Unexpected character '�'",
       "status": "failed"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue2.js-1-null",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue2.js",
+      "rule": null,
+      "message": "Parsing error: Unexpected character '�'",
+      "status": "pending"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue3.js-1-null",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue3.js",
+      "rule": null,
+      "message": "Parsing error: Unexpected character '�'",
+      "status": "pending"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue4.js-1-null",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue4.js",
+      "rule": null,
+      "message": "Parsing error: Unexpected character '�'",
+      "status": "pending"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue5.js-1-null",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue5.js",
+      "rule": null,
+      "message": "Parsing error: Unexpected character '�'",
+      "status": "pending"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\simple.js-1-null",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\simple.js",
+      "rule": null,
+      "message": "Parsing error: Unexpected character '�'",
+      "status": "pending"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\unused.js-1-null",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\unused.js",
+      "rule": null,
+      "message": "Parsing error: Unexpected character '�'",
+      "status": "pending"
     }
   ],
   "completed": []

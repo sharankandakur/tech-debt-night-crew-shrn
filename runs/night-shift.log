@@ -97,3 +97,88 @@ https://eslint.org/chat/help to chat with the team.
 2026-12-22T16:50:21.961Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: getaddrinfo ENOTFOUND sonarcloud.io
 2026-12-22T16:50:21.961Z | [Gatekeeper] | [Report] | Report generated.
 2026-12-22T16:50:21.962Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T16:55:39.181Z | [Gatekeeper] | [Scheduler] | Starting shift loop.
+2026-12-22T16:55:39.182Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T16:55:39.182Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T16:55:39.200Z | [Scout] | [Scan] | SonarQube API failed: getaddrinfo ENOTFOUND sonarcloud.io. Falling back to local scan.
+2026-12-22T16:55:41.390Z | [Scout] | [Scan] | Local scan failed: Command failed: npx eslint ./target-repo --format json
+2026-12-22T16:55:41.391Z | [Scout] | [Scan] | No new issues found.
+2026-12-22T16:55:41.392Z | [Fixer] | [Fix] | No issues to fix.
+2026-12-22T16:55:41.395Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: getaddrinfo ENOTFOUND sonarcloud.io
+2026-12-22T16:55:41.395Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T16:55:41.396Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T16:55:41.396Z | [Gatekeeper] | [Scheduler] | Shift complete.
+2026-12-22T16:57:39.245Z | [Gatekeeper] | [Scheduler] | Starting shift loop.
+2026-12-22T16:57:39.246Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T16:57:39.246Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T16:57:41.888Z | [Scout] | [Scan] | Local scan failed: Command failed: npx eslint ./target-repo --format json
+2026-12-22T16:57:41.888Z | [Scout] | [Scan] | No new issues found.
+2026-12-22T16:57:41.889Z | [Fixer] | [Fix] | No issues to fix.
+2026-12-22T16:57:43.479Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: Request failed with status code 404
+2026-12-22T16:57:43.480Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T16:57:43.480Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T16:58:09.910Z | [Gatekeeper] | [Scheduler] | Starting shift loop.
+2026-12-22T16:58:09.912Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T16:58:09.912Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T16:58:09.932Z | [Scout] | [Scan] | SonarQube API failed: getaddrinfo ENOTFOUND sonarcloud.io. Falling back to local scan.
+2026-12-22T16:58:12.137Z | [Scout] | [Scan] | Local scan failed: Command failed: npx eslint ./target-repo --format json
+2026-12-22T16:58:12.138Z | [Scout] | [Scan] | No new issues found.
+2026-12-22T16:58:12.138Z | [Fixer] | [Fix] | No issues to fix.
+2026-12-22T16:58:12.142Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: getaddrinfo ENOTFOUND sonarcloud.io
+2026-12-22T16:58:12.143Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T16:58:12.144Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T17:05:22.044Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T17:05:22.045Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T17:05:25.036Z | [Scout] | [Scan] | Local scan failed: Command failed: npx eslint ./target-repo --format json
+2026-12-22T17:05:25.036Z | [Scout] | [Scan] | No new issues found.
+2026-12-22T17:05:25.037Z | [Fixer] | [Fix] | No issues to fix.
+2026-12-22T17:05:25.442Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: Request failed with status code 404
+2026-12-22T17:05:25.442Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T17:05:25.442Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T17:17:10.161Z | [Gatekeeper] | [Scheduler] | Starting shift loop.
+2026-12-22T17:17:10.162Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T17:17:10.162Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T17:17:12.553Z | [Scout] | [Scan] | Local scan failed: Command failed: npx eslint ./target-repo --format json
+2026-12-22T17:17:12.554Z | [Scout] | [Scan] | No new issues found.
+2026-12-22T17:17:12.554Z | [Fixer] | [Fix] | No issues to fix.
+2026-12-22T17:17:12.798Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: Request failed with status code 404
+2026-12-22T17:17:12.799Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T17:17:12.799Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T17:22:46.378Z | [Gatekeeper] | [Scheduler] | Starting shift loop.
+2026-12-22T17:22:46.379Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T17:22:46.380Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T17:22:46.400Z | [Scout] | [Scan] | SonarQube API fetch failed: getaddrinfo ENOTFOUND sonarcloud.io.
+2026-12-22T17:22:46.401Z | [Scout] | [Scan] | Local scan failed: Invalid Options:
+- 'cwd' must be an absolute path.
+2026-12-22T17:22:46.403Z | [Scout] | [Scan] | No new issues found.
+2026-12-22T17:22:46.404Z | [Fixer] | [Fix] | No issues to fix.
+2026-12-22T17:22:46.410Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: getaddrinfo ENOTFOUND sonarcloud.io
+2026-12-22T17:22:46.410Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T17:22:46.411Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T17:22:46.411Z | [Gatekeeper] | [Scheduler] | Shift complete.
+2026-12-22T17:24:03.648Z | [Gatekeeper] | [Scheduler] | Starting shift loop.
+2026-12-22T17:24:03.650Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T17:24:03.651Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T17:24:03.673Z | [Scout] | [Scan] | SonarQube API fetch failed: getaddrinfo ENOTFOUND sonarcloud.io.
+2026-12-22T17:24:03.674Z | [Scout] | [Scan] | Local scan failed: path is not defined
+2026-12-22T17:24:03.675Z | [Scout] | [Scan] | No new issues found.
+2026-12-22T17:24:03.676Z | [Fixer] | [Fix] | No issues to fix.
+2026-12-22T17:24:03.681Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: getaddrinfo ENOTFOUND sonarcloud.io
+2026-12-22T17:24:03.682Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T17:24:03.682Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T17:24:03.683Z | [Gatekeeper] | [Scheduler] | Shift complete.
+2026-12-22T17:24:11.969Z | [Gatekeeper] | [Scheduler] | Starting shift loop.
+2026-12-22T17:24:11.970Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T17:24:11.970Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T17:24:11.989Z | [Scout] | [Scan] | SonarQube API fetch failed: getaddrinfo ENOTFOUND sonarcloud.io.
+2026-12-22T17:24:12.149Z | [Gatekeeper] | [SaveState] | Checkpoint updated atomically.
+2026-12-22T17:24:12.149Z | [Scout] | [Scan] | Queued 7 new issues.
+2026-12-22T17:24:12.151Z | [Fixer] | [Fix] | Attempting to fix: C:\Users\sharankandakur\tech-debt-night-crew\target-repo\issue1.js-1-null in C:\Users\sharankandakur\tech-debt-night-crew\target-repo\issue1.js
+2026-12-22T17:24:46.155Z | [Fixer] | [Fix] | Failed to fix C:\Users\sharankandakur\tech-debt-night-crew\target-repo\issue1.js-1-null: Command failed: tirion --prompt "Fix null in C:\Users\sharankandakur\tech-debt-night-crew\target-repo\issue1.js"
+error: could not create C:\Users\sharankandakur\AppData\Local\Packages\sandbox.{f6293210-2d34-47e8-b682-8333f7f0308a}\AC\Tirion\workspaces, where Tirion keeps its files: Access is denied. (os error 5); the shell sandbox of the Tirion session running this command keeps its home read-only. Keep the same home and follow the shell's guidance for the access this step needs.
+
+2026-12-22T17:24:46.157Z | [Gatekeeper] | [SaveState] | Checkpoint updated atomically.
+2026-12-22T17:24:46.164Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: getaddrinfo ENOTFOUND sonarcloud.io
+2026-12-22T17:24:46.165Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T17:24:46.166Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T17:24:46.166Z | [Gatekeeper] | [Scheduler] | Shift complete.

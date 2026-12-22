@@ -1,8 +1,9 @@
 require('dotenv/config');
 const { log } = require('./logger');
 const { loadState, saveState } = require('./state');
-const { execSync } = require('child_process');
-const axios = require('axios'); // Note: Need to install axios
+const path = require('path');
+const { ESLint } = require('eslint');
+const axios = require('axios');
 
 async function scout() {
     log('Scout', 'Scan', 'Scanning repository for issues...');
@@ -21,19 +22,22 @@ async function scout() {
             });
             detectedIssues = response.data.issues.map(i => ({ id: i.key, file: i.component, rule: i.rule, message: i.message }));
         } catch (err) {
-            log('Scout', 'Scan', `SonarQube API failed: ${err.message}. Falling back to local scan.`);
+            log('Scout', 'Scan', `SonarQube API fetch failed: ${err.message}.`);
         }
+    } else {
+        log('Scout', 'Scan', 'SonarQube env not fully configured, skipping API scan.');
     }
 
     if (detectedIssues.length === 0) {
         try {
-            const eslintOutput = execSync(`npx eslint ${targetRepo} --format json`, { encoding: 'utf8' });
-            const files = JSON.parse(eslintOutput);
-            for (const file of files) {
-                for (const message of file.messages) {
+            const eslint = new ESLint({ cwd: path.resolve(targetRepo) });
+            const results = await eslint.lintFiles(["**/*.js"]);
+            
+            for (const result of results) {
+                for (const message of result.messages) {
                     detectedIssues.push({
-                        id: `${file.filePath}-${message.line}-${message.ruleId}`,
-                        file: file.filePath,
+                        id: `${result.filePath}-${message.line}-${message.ruleId}`,
+                        file: result.filePath.replace(targetRepo, ''),
                         rule: message.ruleId,
                         message: message.message
                     });

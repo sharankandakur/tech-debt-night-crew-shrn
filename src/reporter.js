@@ -9,7 +9,7 @@ async function reporter() {
     const state = loadState();
     const reportPath = path.join(__dirname, '../reports/morning-report.md');
     
-    let qualityGate = 'N/A';
+    let qualityGate = 'Skipped — env not configured';
     if (process.env.SONARQUBE_API_URL && process.env.SONARQUBE_TOKEN && process.env.SONARQUBE_PROJECT_KEY) {
         try {
             const response = await axios.get(`${process.env.SONARQUBE_API_URL}/api/qualitygates/project_status?projectKey=${process.env.SONARQUBE_PROJECT_KEY}`, {
@@ -18,6 +18,7 @@ async function reporter() {
             qualityGate = response.data.projectStatus.status;
         } catch (err) {
             log('Gatekeeper', 'Report', `Failed to fetch Quality Gate: ${err.message}`);
+            qualityGate = 'Error';
         }
     }
     
