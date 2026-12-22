@@ -20,6 +20,7 @@ function loadState() {
     if (!fs.existsSync(STATE_FILE)) {
         return { queue: [], completed: [] };
     }
+    // Force read file to ensure latest version is loaded after each atomic write
     return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
 }
 

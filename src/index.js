@@ -1,3 +1,4 @@
+require('dotenv/config');
 const { scout } = require('./scout');
 const { fixer } = require('./fixer');
 const { reporter } = require('./reporter');
@@ -6,7 +7,11 @@ const { log } = require('./logger');
 async function run(dryRun = false) {
     log('Gatekeeper', 'Scheduler', 'Starting shift loop.');
 
-    while (true) {
+    const shiftHours = parseFloat(process.env.SHIFT_HOURS || '6.5');
+    const intervalMinutes = parseInt(process.env.SHIFT_INTERVAL_MINUTES || '15');
+    const endTime = Date.now() + shiftHours * 60 * 60 * 1000;
+
+    while (Date.now() < endTime || dryRun) {
         log('Gatekeeper', 'Scheduler', 'Heartbeat: Checking for tasks.');
 
         try {
@@ -16,13 +21,14 @@ async function run(dryRun = false) {
             
             log('Gatekeeper', 'Scheduler', 'Loop complete. Waiting for next cycle.');
             if (dryRun) break;
-            await new Promise(resolve => setTimeout(resolve, 15 * 60 * 1000)); // 15 minutes
+            await new Promise(resolve => setTimeout(resolve, intervalMinutes * 60 * 1000));
         } catch (err) {
             log('Gatekeeper', 'Scheduler', `Error in loop: ${err.message}`);
             if (dryRun) break;
             await new Promise(resolve => setTimeout(resolve, 60 * 1000)); // Wait 1 min on error
         }
     }
+    log('Gatekeeper', 'Scheduler', 'Shift complete.');
 }
 
 if (require.main === module) {

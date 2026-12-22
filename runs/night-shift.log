@@ -88,3 +88,12 @@ https://eslint.org/chat/help to chat with the team.
 2026-12-22T16:35:20.491Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: Request failed with status code 404
 2026-12-22T16:35:20.492Z | [Gatekeeper] | [Report] | Report generated.
 2026-12-22T16:35:20.492Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
+2026-12-22T16:50:20.515Z | [Gatekeeper] | [Scheduler] | Heartbeat: Checking for tasks.
+2026-12-22T16:50:20.516Z | [Scout] | [Scan] | Scanning repository for issues...
+2026-12-22T16:50:20.519Z | [Scout] | [Scan] | SonarQube API failed: getaddrinfo ENOTFOUND sonarcloud.io. Falling back to local scan.
+2026-12-22T16:50:21.957Z | [Scout] | [Scan] | Local scan failed: Command failed: npx eslint ./target-repo --format json
+2026-12-22T16:50:21.958Z | [Scout] | [Scan] | No new issues found.
+2026-12-22T16:50:21.958Z | [Fixer] | [Fix] | No issues to fix.
+2026-12-22T16:50:21.961Z | [Gatekeeper] | [Report] | Failed to fetch Quality Gate: getaddrinfo ENOTFOUND sonarcloud.io
+2026-12-22T16:50:21.961Z | [Gatekeeper] | [Report] | Report generated.
+2026-12-22T16:50:21.962Z | [Gatekeeper] | [Scheduler] | Loop complete. Waiting for next cycle.
