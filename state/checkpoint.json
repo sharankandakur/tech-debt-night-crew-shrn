@@ -1,11 +1,53 @@
 {
   "queue": [
     {
-      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-1-null",
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-2-no-unused-vars",
       "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
-      "rule": null,
-      "message": "Parsing error: Unexpected character '�'",
+      "rule": "no-unused-vars",
+      "message": "'test' is defined but never used.",
+      "status": "fixed"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-2-no-console",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
+      "rule": "no-console",
+      "message": "Unexpected console statement.",
+      "status": "fixed"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-3-no-empty",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
+      "rule": "no-empty",
+      "message": "Empty block statement.",
       "status": "failed"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-4-no-unused-vars",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
+      "rule": "no-unused-vars",
+      "message": "'e' is defined but never used.",
+      "status": "fixed"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-4-no-empty",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
+      "rule": "no-empty",
+      "message": "Empty block statement.",
+      "status": "fixed"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-6-no-console",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
+      "rule": "no-console",
+      "message": "Unexpected console statement.",
+      "status": "fixed"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-8-no-unused-vars",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
+      "rule": "no-unused-vars",
+      "message": "'y' is assigned a value but never used.",
+      "status": "pending"
     },
     {
       "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue2.js-1-null",
@@ -47,6 +89,13 @@
       "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\unused.js",
       "rule": null,
       "message": "Parsing error: Unexpected character '�'",
+      "status": "pending"
+    },
+    {
+      "id": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js-4-no-console",
+      "file": "C:\\Users\\sharankandakur\\tech-debt-night-crew\\target-repo\\issue1.js",
+      "rule": "no-console",
+      "message": "Unexpected console statement.",
       "status": "pending"
     }
   ],
