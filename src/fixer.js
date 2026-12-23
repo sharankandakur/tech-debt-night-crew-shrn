@@ -3,7 +3,6 @@ const { log } = require('./logger');
 const { loadState, saveState } = require('./state');
 const { execSync } = require('child_process');
 const path = require('path');
-const fs = require('fs');
 
 async function fixer() {
     const state = loadState();
@@ -14,7 +13,7 @@ async function fixer() {
         return;
     }
 
-    const MAX_FIXES = parseInt(process.env.MAX_FIXES_PER_SHIFT || '6');
+    const MAX_FIXES = Number.parseInt(process.env.MAX_FIXES_PER_SHIFT || '6', 10);
     const fixAttempts = state.queue.filter(q => q.status === 'fixed' || q.status === 'failed').length;
 
     if (fixAttempts >= MAX_FIXES) {

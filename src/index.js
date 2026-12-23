@@ -13,8 +13,8 @@ async function run(dryRun = false) {
     const STATE_FILE = path.join(__dirname, '../state/checkpoint.json');
     fs.writeFileSync(STATE_FILE, JSON.stringify({ queue: [], completed: [] }, null, 2));
 
-    const shiftHours = parseFloat(process.env.SHIFT_HOURS || '6.5');
-    const intervalMinutes = parseInt(process.env.SHIFT_INTERVAL_MINUTES || '15');
+    const shiftHours = Number.parseFloat(process.env.SHIFT_HOURS || '6.5');
+    const intervalMinutes = Number.parseInt(process.env.SHIFT_INTERVAL_MINUTES || '15', 10);
     const endTime = Date.now() + shiftHours * 60 * 60 * 1000;
 
     while (Date.now() < endTime) {
@@ -29,7 +29,7 @@ async function run(dryRun = false) {
             if (dryRun) break;
             await new Promise(resolve => setTimeout(resolve, intervalMinutes * 60 * 1000));
         } catch (err) {
-            log('Gatekeeper', 'Scheduler', `Error in loop: ${err.message}`);
+            log('Gatekeeper', 'Scheduler', `Error: ${err.message}`);
             if (dryRun) break;
             await new Promise(resolve => setTimeout(resolve, 60 * 1000)); // Wait 1 min on error
         }
